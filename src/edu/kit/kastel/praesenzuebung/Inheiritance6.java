@@ -1,0 +1,31 @@
+package edu.kit.kastel.praesenzuebung;
+
+@SuppressWarnings("all")
+public class Inheiritance6 {
+
+    static class Parent {
+        static int x = 17;
+
+        public Parent() {
+            System.out.println("A");
+            h();
+        }
+
+        void h() { System.out.println(x); }
+    }
+
+    static class Child extends Parent {
+        static int x = 42;
+
+        public Child() {
+            h();
+        }
+
+        void h() { System.out.println(x); }
+    }
+
+    public static void main(String[] args) {
+        Parent p = new Child();
+    }
+
+}
